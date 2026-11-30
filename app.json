@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Voice Call Translator",
+    "slug": "voice-call-translator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.vistara.voicecalltranslator",
+      "permissions": ["android.permission.RECORD_AUDIO"]
+    }
+  }
+}
