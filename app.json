@@ -6,8 +6,16 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
+    "icon": "./icon.png",
+    "splash": {
+      "backgroundColor": "#000000"
+    },
     "android": {
       "package": "com.vistara.voicecalltranslator",
+      "adaptiveIcon": {
+        "foregroundImage": "./icon.png",
+        "backgroundColor": "#000000"
+      },
       "permissions": ["android.permission.RECORD_AUDIO"]
     },
     "extra": {
