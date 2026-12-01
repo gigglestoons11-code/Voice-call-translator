@@ -9,6 +9,11 @@
     "android": {
       "package": "com.vistara.voicecalltranslator",
       "permissions": ["android.permission.RECORD_AUDIO"]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ebfd92d4-8348-4a0d-96f0-957adee395be"
+      }
     }
   }
 }
