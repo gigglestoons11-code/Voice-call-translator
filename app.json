@@ -11,7 +11,7 @@
       "backgroundColor": "#000000"
     },
     "android": {
-      "package": "com.vistara.voicecalltranslator",
+      "package": "com.vistara.voicecalltranslater",
       "adaptiveIcon": {
         "foregroundImage": "./icon.png",
         "backgroundColor": "#000000"
